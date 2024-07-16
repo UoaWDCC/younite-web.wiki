@@ -17,11 +17,24 @@ Hey, welcome onboard!
 4. `npm run setup` (= npm install in all three folders)
 
 ### Running The Application Locally
+4. Copy the provided .env files into the `next` and `strapi` folders respectively.
 5. `cd strapi` and `npm run dev`
-6. **In a new terminal**, `cd next` and `npm run dev`
+6. **In a new terminal**, `cd next` and `npm run dev`  
 Step 5 & 6 starts up the Next.JS app and Strapi CMS - you can access them through the links printed in the console.
 
-7. You'll need to populate the Strapi CMS (database) in order for the Next app to load. Log in to the admin dashboard (credentials are commented in the strapi .env file) and head to the content manager tab.
+### Setting Up Strapi
+You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
+
+7. Log in to the admin dashboard (credentials in the strapi .env file)
+<img src="https://github.com/user-attachments/assets/5308a142-8354-4fa3-a35f-f48fb607a78b" width=600 />
+
+8. Head to the content manager tab and fill everything out. It can be gibberish - the data is stored locally on your machine and everyone has a different copy of the data for testing.
+<img src="https://github.com/user-attachments/assets/2c19180f-a8f6-43ef-acc6-41f9bb64b37d" width=600 />
+
+9. Save AND publish each page.
+
+This is what the home page of the Next app looks like after populating Strapi.  
+<img src="https://github.com/user-attachments/assets/5a96c2da-aa41-4cf7-a025-10a5dcebdb56" width=600 />
 
 ## 2024 Team
 
