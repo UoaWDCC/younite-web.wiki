@@ -2,7 +2,7 @@
 
 Hey, welcome onboard!
 
-[Deployment](https://younite.wdcc.co.nz/)
+Check out [[Getting Started]] or the [Deployment](https://younite.wdcc.co.nz/)
 
 ## 2024 Team
 
