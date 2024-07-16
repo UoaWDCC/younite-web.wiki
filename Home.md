@@ -28,10 +28,25 @@ You'll need to populate the Strapi CMS (database) in order for the Next app to l
 8. Log in to the admin dashboard (credentials in the strapi .env file)
 <img src="https://github.com/user-attachments/assets/5308a142-8354-4fa3-a35f-f48fb607a78b" width=600 />
 
-9. Head to the content manager tab and fill everything out. It can be gibberish - the data is stored locally on your machine and everyone has a different copy of the data for testing.
+9. Head to Settings > API Tokens and generate a new unlimited, full-access token.
+<img src="https://github.com/user-attachments/assets/c100a617-bf0b-48cc-a89f-4fa5b357d99c" width=600 />
+
+10. After saving, make sure to copy the generated token (treat it as a password) and paste it into the `next/.env` file in your repository. You can only view this once but you can regenerate a token if you lose it.
+
+<img src="https://github.com/user-attachments/assets/6485e400-3e31-40a5-a9c4-908b3ed8c61a" width=600 /><br />
+<img src="https://github.com/user-attachments/assets/4dcf94da-e79e-451b-8eb8-47edfe885b99" width=600 />
+
+11. Head to the content manager tab and fill everything out. It can be gibberish - the data is stored locally on your machine and everyone has a different copy of the data for testing.
 <img src="https://github.com/user-attachments/assets/2c19180f-a8f6-43ef-acc6-41f9bb64b37d" width=600 />
 
-10. Save AND publish each page.
+Exception: the header tab needs these specific URLs to link properly. Names don't matter.
+- `/about`
+- `/projects`
+- `/members`
+- `/feedback`
+- `/`
+
+12. Save AND publish each page.
 
 This is what the home page of the Next app looks like after populating Strapi.  
 <img src="https://github.com/user-attachments/assets/5a96c2da-aa41-4cf7-a025-10a5dcebdb56" width=600 />
