@@ -12,7 +12,9 @@ If not related to an issue, leave off the number and choose a good, concise name
 
 ## Commits
 
-`:gitmoji: presentTenseVerb description` e.g. `:sparkles: implement dashboard component` `:bug: fix home image not loading`
+`:gitmoji: presentTenseVerb description`
+
+E.g. `:sparkles: implement dashboard component` `:bug: fix home image not loading`
 
 
 
