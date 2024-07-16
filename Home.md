@@ -1,5 +1,3 @@
-# WDCC Younite Wiki
-
 Hey, welcome onboard!
 
 Check out [[Getting Started]] or the [Deployment](https://younite.wdcc.co.nz/)
