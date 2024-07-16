@@ -1,22 +1,20 @@
-## Getting Started
-
 > You will need node version 18.17.0 and git (any version).
 > - If you have [nvm](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/), type the command `nvm use 18.17.0` and check the node version with `node -v`
 > - If this is your first time using [git](https://git-scm.com/downloads), you may want to check out [Getting-Started-First-Time-Git-Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
-### First-Time Setup
+## First-Time Setup
 1. `git clone https://github.com/UoaWDCC/younite-web.git`
 2. `cd younite-web`
 3. Make sure your node version is **18.17.0**
 4. `npm run setup` (= npm install in all three folders)
 5. Copy the provided .env files (resources channel on Discord) into the `next` and `strapi` folders respectively.
 
-### Running The Application Locally
+## Running The Application Locally
 6. `cd strapi` and `npm run dev`
 7. **In a new terminal**, `cd next` and `npm run dev`  
 Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them through the links printed in the console.
 
-### Setting Up Strapi
+## Setting Up Strapi
 You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
 
 8. Log in to the admin dashboard (credentials in the strapi .env file)
