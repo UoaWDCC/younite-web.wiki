@@ -30,4 +30,5 @@ Hey, welcome onboard!
 1. `cd strapi` and `npm run dev`
 1. **In a new terminal**, `cd next` and `npm run dev`
 
-Step 5 & 6 starts up the Next.JS application and Strapi and is what you'll do each time you want to view the project.
+Step 5 & 6 starts up the Next.JS application and Strapi CMS - you can access them through the links printed in the console.
+
