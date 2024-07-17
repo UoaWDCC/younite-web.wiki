@@ -14,9 +14,9 @@
 7. **In a new terminal**, `cd next` and `npm run dev`  
 Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them through the links printed in the console.
 
-Potential errors:
+### Potential errors:
 - Next app crashes with invalid URL/token/etc - check your `.env` files exist, are saved, and are in the right place
-- 
+- When I run `npm run dev` the command never terminates!: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - Something about better-sqlite3 and NODE_VERSION 115: check `node -v` is 18.17.0 then run `npm rebuild better-sqlite3` in the strapi folder
 - The Next app throws a 401 authentication error: good job that's actually what you want at this stage! Head to the next section
 
@@ -45,6 +45,13 @@ Exception: the header tab needs these specific URLs to link properly. Names don'
 - `/`
 
 12. Save AND publish each page.
+
+### Potential errors:
+- Fetch failed: Strapi isn't running correctly - is the terminal running and can you access the admin dashboard?
+- 401: You're not authenticating. Head to step 9.
+- 403: You're unauthorized. You've provided an API key but for some reason that's not authorized to access data. Check you gave full permissions and copied the token properly?
+- 404: You're authenticated and authorized, but you just can't find the content. Check your URL is right, and that you've successfully saved AND PUBLISHED both the header and the specific data for the page you're viewing.
+- 505: Internal server error. Uh, Strapi messed up somewhere - try restart everything and message one of us if you can't figure out a workaround yourself :)
 
 ## Result
 
