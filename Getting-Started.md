@@ -2,12 +2,14 @@
 > - If you have [nvm](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/), type the command `nvm use 18.17.0` and check the node version with `node -v`
 > - If this is your first time using [git](https://git-scm.com/downloads), you may want to check out [Getting-Started-First-Time-Git-Setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
 
+
 ## First-Time Setup
 1. `git clone https://github.com/UoaWDCC/younite-web.git`
 2. Open the folder created `younite-web` in VSCode (open the folder itself - don't have it as a subfolder)
 3. Make sure your node version is **18.17.0**
 4. `npm run setup` (if that doesn't work, run `npm install` in all three folders - see the root package.json)
 5. Copy the provided .env files (resources channel on Discord) into the `next` and `strapi` folders respectively. If you're doing this after running the applications, you'll need to restart them for the changes to take effect.
+
 
 ## Running The Application Locally
 6. `cd strapi` and `npm run dev`
@@ -16,9 +18,11 @@ Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them throug
 
 ### Potential errors:
 - Next app crashes with invalid URL/token/etc - check your `.env` files exist, are saved, and are in the right place
-- When I run `npm run dev` the command never terminates!: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - Something about better-sqlite3 and NODE_VERSION 115: check `node -v` is 18.17.0 then run `npm rebuild better-sqlite3` in the strapi folder
+- Oops my node version wasn't 18.17.0 exactly: delete all the node_module folders and rerun `npm run setup` / `npm install`x3
+- When I run `npm run dev` the command never terminates: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - The Next app throws a 401 authentication error: good job that's actually what you want at this stage! Head to the next section
+
 
 ## Setting Up Strapi
 You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
