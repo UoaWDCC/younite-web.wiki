@@ -17,6 +17,7 @@
 Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them through the links printed in the console.
 
 ### Potential errors:
+- 'next'/'strapi' is not recognized as an internal or external command: cd into the relevant folder, check `node -v` is 18.17.0 then run `npm install`
 - Next app crashes with invalid URL/token/etc - check your `.env` files exist, are saved, and are in the right place
 - Something about better-sqlite3 and NODE_VERSION 115: check `node -v` is 18.17.0 then run `npm rebuild better-sqlite3` in the strapi folder
 - Oops my node version wasn't 18.17.0 exactly: delete all the node_module folders and rerun `npm run setup` / `npm install`x3
