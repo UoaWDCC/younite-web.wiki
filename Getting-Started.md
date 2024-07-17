@@ -4,15 +4,21 @@
 
 ## First-Time Setup
 1. `git clone https://github.com/UoaWDCC/younite-web.git`
-2. `cd younite-web`
+2. Open the folder created `younite-web` in VSCode (open the folder itself - don't have it as a subfolder)
 3. Make sure your node version is **18.17.0**
-4. `npm run setup` (= npm install in all three folders)
+4. `npm run setup` (if that doesn't work, run `npm install` in all three folders - see the root package.json)
 5. Copy the provided .env files (resources channel on Discord) into the `next` and `strapi` folders respectively. If you're doing this after running the applications, you'll need to restart them for the changes to take effect.
 
 ## Running The Application Locally
 6. `cd strapi` and `npm run dev`
 7. **In a new terminal**, `cd next` and `npm run dev`  
 Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them through the links printed in the console.
+
+Potential errors:
+- Next app crashes with invalid URL/token/etc - check your `.env` files exist, are saved, and are in the right place
+- 
+- Something about better-sqlite3 and NODE_VERSION 115: check `node -v` is 18.17.0 then run `npm rebuild better-sqlite3` in the strapi folder
+- The Next app throws a 401 authentication error: good job that's actually what you want at this stage! Head to the next section
 
 ## Setting Up Strapi
 You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
@@ -28,7 +34,7 @@ You'll need to populate the Strapi CMS (database) in order for the Next app to l
 <img src="https://github.com/user-attachments/assets/6485e400-3e31-40a5-a9c4-908b3ed8c61a" width=600 /><br />
 <img src="https://github.com/user-attachments/assets/4dcf94da-e79e-451b-8eb8-47edfe885b99" width=600 />
 
-11. Head to the content manager tab and fill everything out. It can be gibberish - the data is stored locally on your machine and everyone has a different copy of the data for testing.
+11. Head to the content manager tab and fill everything out. It can be gibberish - the data is stored locally on your machine and everyone has a different copy of the data for testing. I recommend starting with the header and home-page types so your home page loads.
 <img src="https://github.com/user-attachments/assets/2c19180f-a8f6-43ef-acc6-41f9bb64b37d" width=600 />
 
 Exception: the header tab needs these specific URLs to link properly. Names don't matter.
