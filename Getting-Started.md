@@ -7,7 +7,7 @@
 2. `cd younite-web`
 3. Make sure your node version is **18.17.0**
 4. `npm run setup` (= npm install in all three folders)
-5. Copy the provided .env files (resources channel on Discord) into the `next` and `strapi` folders respectively.
+5. Copy the provided .env files (resources channel on Discord) into the `next` and `strapi` folders respectively. If you're doing this after running the applications, you'll need to restart them for the changes to take effect.
 
 ## Running The Application Locally
 6. `cd strapi` and `npm run dev`
