@@ -1,0 +1,28 @@
+If you haven't set up your local repository yet, check our [[Getting Started]]. Otherwise, read on!
+
+## 🏃 Sprint Structure
+
+- [1] Wed: Sprint meeting
+- [2] Wed: Mid-sprint meeting
+
+## 🎫 Tickets: How To
+
+Important: see [[Conventions]]
+
+1. Tickets are assigned at sprint meetings
+1. Find your ticket on the [Kanban Board](https://github.com/orgs/UoaWDCC/projects/44/views/3) and move it to 'in progress'
+1. If working in a pair, create a thread on Discord in the [tickets channel](https://discord.com/channels/1208039224679342120/1262942176451493898) to communicate
+1. Create a new branch for your ticket
+1. Work on your ticket, committing as you go
+1. When done, open a PR and move your ticket to 'in review'
+1. Once merged, move your ticket to 'resolved'
+
+## 🌳 Handy Git Commands
+
+- `git clone <link>`
+- `git pull`
+- `git checkout <branchname>`
+- `git branch <newbranchname>`
+- `git checkout -b <newbranchname>` (make new branch & checkout in one)
+- `git commit -m "<message>"`
+- `git push`
