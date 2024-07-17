@@ -44,3 +44,5 @@ Exception: the header tab needs these specific URLs to link properly. Names don'
 
 This is what the home page of the Next app looks like after populating Strapi.  
 <img src="https://github.com/user-attachments/assets/5a96c2da-aa41-4cf7-a025-10a5dcebdb56" width=600 />
+
+You're ready to work on a ticket! See [[Workflow]]
