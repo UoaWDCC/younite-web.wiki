@@ -2,7 +2,11 @@ Please follow these conventions! They'll let us do things like easily match issu
 
 ## ✨ Issues and Bug Reports
 
-These will be created by Yvonne and Nate for now, but stay tuned for later!
+You can find them on the [Kanban Board](https://github.com/orgs/UoaWDCC/projects/44/views/3).
+
+## 🧵 Discord Threads
+
+`issuenum Issue Name` e.g. `001 Set Up Repository`
 
 ## 🌳 Branches
 
