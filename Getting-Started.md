@@ -55,8 +55,9 @@ Exception: the header tab needs these specific URLs to link properly. Names don'
 - 401: You're not authenticating. Head to step 9.
 - 403: You're unauthorized. You've provided an API key but for some reason that's not authorized to access data. Check you gave full permissions and copied the token properly?
 - 404: You're authenticated and authorized, but you just can't find the content. Check your URL is right, and that you've successfully saved AND PUBLISHED both the header and the specific data for the page you're viewing.
-- 505: Internal server error. Uh, Strapi messed up somewhere - try restart everything and message one of us if you can't figure out a workaround yourself :)  
-`next\util\strapi.ts` might be useful to look at - that's where the fetching happens
+- 505: Internal server error. Uh, Strapi messed up somewhere - try restart everything and message one of us if you can't figure out a workaround yourself :)
+
+It might pay to chuck a few console.logs in `next\util\strapi.ts` - that's where the fetching happens.
 
 ## Result
 
