@@ -24,7 +24,6 @@ Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them throug
 - When I run `npm run dev` the command never terminates: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - The Next app throws a 401 authentication error: good job that's actually what you want at this stage! Head to the next section
 
-
 ## Setting Up Strapi
 You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
 
@@ -56,7 +55,8 @@ Exception: the header tab needs these specific URLs to link properly. Names don'
 - 401: You're not authenticating. Head to step 9.
 - 403: You're unauthorized. You've provided an API key but for some reason that's not authorized to access data. Check you gave full permissions and copied the token properly?
 - 404: You're authenticated and authorized, but you just can't find the content. Check your URL is right, and that you've successfully saved AND PUBLISHED both the header and the specific data for the page you're viewing.
-- 505: Internal server error. Uh, Strapi messed up somewhere - try restart everything and message one of us if you can't figure out a workaround yourself :)
+- 505: Internal server error. Uh, Strapi messed up somewhere - try restart everything and message one of us if you can't figure out a workaround yourself :)  
+`next\util\strapi.ts` might be useful to look at - that's where the fetching happens
 
 ## Result
 
