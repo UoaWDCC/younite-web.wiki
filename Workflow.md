@@ -13,6 +13,8 @@ Important: see [[Conventions]]
 1. Find your ticket on the [Kanban Board](https://github.com/orgs/UoaWDCC/projects/44/views/3) and move it to 'in progress'
 1. If working in a pair, create a thread on Discord in the [Tickets Channel](https://discord.com/channels/1208039224679342120/1262942176451493898) to communicate
 1. Create a new branch for your ticket
+1. Check the requirements for your ticket and make sure you have a solid grasp of what to do! (If not, ask!)  
+For visual designs, check out the [Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design?node-id=0-1&t=NFacg6jQZsxx73hm-0) (it's a bit of a mess from 2023, but you can find the finalised designs in the bottom left - everything else can be ignored).
 1. Work on your ticket, committing as you go
 1. When done, open a PR (choose 2 PR reviewers: Nate or Yvonne, +1 more) and move your ticket to 'in review'
 1. Once merged, move your ticket to 'resolved'
