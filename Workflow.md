@@ -30,8 +30,8 @@ For visual designs, check out the [Figma](#Figma)
 
 - `git clone <link>`
 - `git pull`
-- `git checkout <branchname>`
 - `git branch <newbranchname>`
+- `git checkout <branchname>`
 - `git checkout -b <newbranchname>` (make new branch & checkout in one)
 - `git commit -m "<message>"`
 - `git push` (if you haven't published your branch yet, git will prompt you - run the command they give)
