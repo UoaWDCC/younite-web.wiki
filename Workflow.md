@@ -33,5 +33,6 @@ For visual designs, check out the [Figma](#Figma)
 - `git branch <newbranchname>`
 - `git checkout <branchname>`
 - `git checkout -b <newbranchname>` (make new branch & checkout in one)
+- `git add .`
 - `git commit -m "<message>"`
 - `git push` (if you haven't published your branch yet, git will prompt you - run the command they give)
