@@ -21,10 +21,11 @@ Steps 6 & 7 start up the Next.JS app and Strapi CMS - you can access them throug
 - Next app crashes with invalid URL/token/etc - check your `.env` files exist, are saved, and are in the right place
 - Something about better-sqlite3 and NODE_VERSION 115: check `node -v` is 18.17.0 then run `npm rebuild better-sqlite3` in the strapi folder
 - Oops my node version wasn't 18.17.0 exactly: delete all the node_module folders and rerun `npm run setup` / `npm install`x3
-- When I run `npm run dev` the command never terminates: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - Windows - I get an ExecutionPolicy error: run `Set-ExecutionPolicy RemoteSigned` in the terminal
+- When I run `npm run dev` the command never terminates: yep that's what you want - you want both Next and Strapi to run forever until you terminate them with `ctrl + C`
 - The terminal mentions vulnerabilities or auditing: that's okay! Feel free to ignore that 🙃
-- The Next app throws a 401 authentication error: good job that's actually what you want at this stage! Head to the next section
+- Strapi throws a bunch of ERESOLVE warnings: that's okay! Feel free to ignore that 🙃
+- The Next app throws a 401 authentication error: good job that's means you're ready for the next bit! Head to the next section
 
 ## Setting Up Strapi
 You'll need to populate the Strapi CMS (database) in order for the Next app to load. Sorry, this step's a little tedious.
