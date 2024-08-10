@@ -7,6 +7,8 @@
 - [🚀 Staging](https://younite-staging.fly.dev/)
 - [🚀 Production](https://younite.wdcc.co.nz/)
 - [🎨 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
+- [💻 Frontend](http://localhost:3000/)
+- [💻 Strapi](http://localhost:1337/admin)
 
 ### Drive
 - [📄 Academy](https://docs.google.com/document/d/1YhdcRv4rL2SjQsVtOqiyNg-tNraPeJI4ZC63-mCkxdk/edit)
@@ -15,5 +17,5 @@
 - [📁 Younite (2023 archive)](https://drive.google.com/drive/folders/1Z-XnE8h-LKqKaoLsdeMjvt6RSuviEpNY)
 
 ### Younite
-- [Howick Youthboard](https://www.howickyouthcouncil.org.nz/)
-- [Tiktok](https://www.tiktok.com/@y0un1te)
+- [🔗 Howick Youthboard](https://www.howickyouthcouncil.org.nz/) (inspiration)
+- [🔗 Tiktok](https://www.tiktok.com/@y0un1te)
