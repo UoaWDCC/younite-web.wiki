@@ -1,12 +1,12 @@
 ### Admin
+- [✨ Project Board](https://github.com/orgs/UoaWDCC/projects/44/views/1)
 - [🤖 Discord](https://discord.com/channels/1208039224679342120/1262942176451493898)
-- [📄 Project Board](https://github.com/orgs/UoaWDCC/projects/44/views/1)
-- [📄 This Wiki](https://github.com/UoaWDCC/younite-web/wiki/Linktree)
+- 📧 Team Email: younite@projects.wdcc.co.nz
 
 ### Dev
 - [🚀 Staging](https://younite-staging.fly.dev/)
 - [🚀 Production](https://younite.wdcc.co.nz/)
-- [🎨 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
+- [💄 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
 - [💻 Frontend](http://localhost:3000/)
 - [💻 Strapi](http://localhost:1337/admin)
 
