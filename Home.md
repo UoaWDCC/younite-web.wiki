@@ -14,3 +14,5 @@ Check out [[Getting Started]] or the [Deployment](https://younite.wdcc.co.nz/)
 - Krish Masanam
 - Tiaria Wilson
 - Deiza Talreja
+
+Projects contact: projects@wdcc.co.nz
