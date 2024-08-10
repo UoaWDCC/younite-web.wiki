@@ -11,4 +11,9 @@
 ### Drive
 - [📄 Academy](https://docs.google.com/document/d/1YhdcRv4rL2SjQsVtOqiyNg-tNraPeJI4ZC63-mCkxdk/edit)
 - [📁 Younite](https://drive.google.com/drive/u/1/folders/16hAdvN5I_KE3fc6SCUHA8H2a6BBFKL_9)
+- [📁 Meeting Minutes](https://drive.google.com/drive/u/1/folders/1DF7FZBZUPFCHZmsvo1rbsVIzfDrzEuQ_)
 - [📁 Younite (2023 archive)](https://drive.google.com/drive/folders/1Z-XnE8h-LKqKaoLsdeMjvt6RSuviEpNY)
+
+### Younite
+- [Howick Youthboard](https://www.howickyouthcouncil.org.nz/)
+- [Tiktok](https://www.tiktok.com/@y0un1te)
