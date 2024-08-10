@@ -17,5 +17,8 @@
 - [📁 Younite (2023 archive)](https://drive.google.com/drive/folders/1Z-XnE8h-LKqKaoLsdeMjvt6RSuviEpNY)
 
 ### Younite
-- [🔗 Howick Youthboard](https://www.howickyouthcouncil.org.nz/) (inspiration)
+- [🔗 Linktree](https://linktr.ee/younitedt?utm_source=linktree_profile_share&ltsid=f50e90c4-8dee-4350-8645-fe0822773924)
+- [🔗 Devonport Locals Facebook Group (NZ)](https://www.facebook.com/groups/104887609666091/) (where they currently advertise events)
 - [🔗 Tiktok](https://www.tiktok.com/@y0un1te)
+- [🔗 Member Sign-ups](https://younitechair.typeform.com/to/OFpGT9)
+- [🔗 Howick Youthboard](https://www.howickyouthcouncil.org.nz/) (inspiration)
