@@ -5,11 +5,9 @@
 - 📧 Testing Email: younitedev@gmail.com
 
 ### Dev
-- [🚀 Staging](https://younite-staging.fly.dev/)
-- [🚀 Production](https://younite.wdcc.co.nz/)
 - [💄 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
-- [💻 Frontend](http://localhost:3000/)
-- [💻 Strapi](http://localhost:1337/admin)
+- ✈️ Staging: &nbsp;&nbsp;&nbsp;&nbsp;&thinsp; [Next](https://younite-staging.fly.dev/) [Strapi](https://younite-strapi-staging.fly.dev/admin/)
+- 🚀 Production: [Next](https://younite.wdcc.co.nz/) [Strapi](https://younite-strapi.fly.dev/admin) (public URL: https://younite.wdcc.co.nz/)
 
 ### Drive
 - [📄 Academy](https://docs.google.com/document/d/1YhdcRv4rL2SjQsVtOqiyNg-tNraPeJI4ZC63-mCkxdk/edit)
