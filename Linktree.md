@@ -6,7 +6,8 @@
 
 ### Dev
 - [💄 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
-- ✈️ Staging: &nbsp;&nbsp;&nbsp;&nbsp;&thinsp; [Next](https://younite-staging.fly.dev/) [Strapi](https://younite-strapi-staging.fly.dev/admin/)
+- [:rocket: Deployments](https://github.com/UoaWDCC/younite-web/actions)
+- 🏗️ Staging: &nbsp;&nbsp;&nbsp;&nbsp;&thinsp; [Next](https://younite-staging.fly.dev/) [Strapi](https://younite-strapi-staging.fly.dev/admin/)
 - 🚀 Production: [Next](https://younite.wdcc.co.nz/) [Strapi](https://younite-strapi.fly.dev/admin) (public URL: https://younite.wdcc.co.nz/)
 
 ### Drive
