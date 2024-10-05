@@ -1,6 +1,7 @@
 ### Admin
 - [📄 Remaining Tasks](https://docs.google.com/document/d/1zDFruDYd4H41mKmbxczif-0YHj2EmCYUJKdTlVkHi38/edit#heading=h.bptw6b4r7lxr)
 - [✨ Project Board](https://github.com/orgs/UoaWDCC/projects/44/views/1)
+- [💄 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
 
 ### Comms
 - [🤖 Discord](https://discord.com/channels/1208039224679342120/1262942176451493898)
@@ -8,7 +9,6 @@
 - 📧 Testing Email: younitedev@gmail.com
 
 ### Dev
-- [💄 Figma](https://www.figma.com/design/XRE3luBypaVooSWzwqvdRn/Younite-Design)
 - 🏗️ Staging: &nbsp;&nbsp;&nbsp;&nbsp;&thinsp; [Next](https://younite-staging.fly.dev/) [Strapi](https://younite-strapi-staging.fly.dev/admin/)
 - 🚀 Production: [Next](https://younite.wdcc.co.nz/) [Strapi](https://younite-strapi.fly.dev/admin) (public URL: https://younite.wdcc.co.nz/)
 
