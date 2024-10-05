@@ -1,5 +1,8 @@
 ### Admin
+- [📄 Remaining Tasks](https://docs.google.com/document/d/1zDFruDYd4H41mKmbxczif-0YHj2EmCYUJKdTlVkHi38/edit#heading=h.bptw6b4r7lxr)
 - [✨ Project Board](https://github.com/orgs/UoaWDCC/projects/44/views/1)
+
+### Comms
 - [🤖 Discord](https://discord.com/channels/1208039224679342120/1262942176451493898)
 - 📧 Team Email: younite@projects.wdcc.co.nz
 - 📧 Testing Email: younitedev@gmail.com
